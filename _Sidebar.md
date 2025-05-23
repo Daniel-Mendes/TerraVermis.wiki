@@ -1,10 +1,12 @@
-1. Items  
-  1.1 Earthworm  
-  1.2 Fishing Rod with Bait  
-  1.3 Earthworm Stew  
+**Items**
 
-2. Blocks  
-  2.1 Wormy Dirt  
-  2.2 Wormy Grass Block  
-  2.3 Wormy Podzol  
-  2.4 Wormy Mycelium  
+- [Earthworm](https://github.com/Daniel-Mendes/TerraVermis/wiki/Earthworm)
+- [Fishing Rod with Bait](https://github.com/Daniel-Mendes/TerraVermis/wiki/Fishing-Rod-with-Bait)
+- [Earthworm Stew](https://github.com/Daniel-Mendes/TerraVermis/wiki/Earthworm-Stew)
+
+**Blocks**
+
+  - Wormy Dirt
+  - Wormy Grass Block
+  - Wormy Podzol
+  - Wormy Mycelium
