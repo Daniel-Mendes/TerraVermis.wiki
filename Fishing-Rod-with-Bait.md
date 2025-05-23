@@ -11,4 +11,4 @@ Can be crafted with a [Fishing Rod](https://minecraft.wiki/w/Fishing_Rod) and an
 
 ### Trading
 
-You can trade 4 [Emerald](https://minecraft.wiki/w/Emerald) with the [Villager Fisherman](https://minecraft.wiki/w/Trading#Fisherman).
+You can trade 4x[Emerald](https://minecraft.wiki/w/Emerald) with the [Villager Fisherman](https://minecraft.wiki/w/Trading#Fisherman).
