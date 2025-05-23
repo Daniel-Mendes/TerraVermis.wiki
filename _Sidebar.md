@@ -1,4 +1,4 @@
-**Items**
+### Items
 
 - [Earthworm](https://github.com/Daniel-Mendes/TerraVermis/wiki/Earthworm)
 - [Fishing Rod with Bait](https://github.com/Daniel-Mendes/TerraVermis/wiki/Fishing-Rod-with-Bait)
