@@ -6,7 +6,7 @@
 
 **Blocks**
 
-- [Topsoil](https://github.com/Daniel-Mendes/TerraVermis/wiki/Wormy-Farmland)
+- [Topsoil](https://github.com/Daniel-Mendes/TerraVermis/wiki/Topsoil)
 - [Wormy Dirt](https://github.com/Daniel-Mendes/TerraVermis/wiki/Wormy-Dirt)
 - Wormy Grass Block
 - Wormy Podzol
