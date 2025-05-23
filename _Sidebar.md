@@ -6,7 +6,7 @@
 
 **Blocks**
 
-  - Wormy Dirt
+  - [Wormy Dirt](https://github.com/Daniel-Mendes/TerraVermis/wiki/Wormy-Dirt)
   - Wormy Grass Block
   - Wormy Podzol
   - Wormy Mycelium
