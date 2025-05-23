@@ -4,7 +4,7 @@
 - [Fishing Rod with Bait](https://github.com/Daniel-Mendes/TerraVermis/wiki/Fishing-Rod-with-Bait)
 - [Earthworm Stew](https://github.com/Daniel-Mendes/TerraVermis/wiki/Earthworm-Stew)
 
-**Blocks**
+### Blocks
 
 - [Topsoil](https://github.com/Daniel-Mendes/TerraVermis/wiki/Topsoil)
 - [Wormy Dirt](https://github.com/Daniel-Mendes/TerraVermis/wiki/Wormy-Dirt)
